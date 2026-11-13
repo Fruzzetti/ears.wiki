@@ -27,7 +27,7 @@ If you slice an audio stream into naive 30-second chunks, anyone speaking right 
 
 Every time Ears starts up, it probes your system's CPU, system RAM, GPU, and available VRAM:
 
-**NVIDIA CUDA GPUs**: Automatically selects large-v3-turbo (float16) when voldoende VRAM is available, or scales down to small (int8_float16) on lighter cards.
+**NVIDIA CUDA GPUs**: Automatically selects large-v3-turbo (float16) when sufficient VRAM is available, or scales down to small (int8_float16) on lighter cards.
 
 **Apple Silicon & Multi-Core CPUs**: Automatically selects small or base (int8 quantized) so transcription stays faster than real-time without bogging down your machine.
 
