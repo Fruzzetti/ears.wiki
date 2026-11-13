@@ -7,7 +7,7 @@ Most security cameras and NVRs already have microphones built in, but reviewing 
 No cloud subscriptions, no external API keys, and zero audio or text ever leaves your network.
 
 
-***
+ 
 
 ## **How it works under the hood**
 
@@ -68,7 +68,7 @@ Even though Ears is designed for your private LAN, it treats local network and b
 **Localhost-Only Native OS Folder Picker**: Clicking Browse on 127.0.0.1 opens your OS's native folder picker, while remote LAN sessions get a safe text prompt instead of popping a window up on the host machine.
 
 
-***
+ 
 
 # **Important Disclaimers**
 
@@ -91,6 +91,9 @@ Capturing, recording, or transcribing spoken conversations is regulated by feder
 * Even on your own property or at a business, local laws may require clearly visible signage (for example: "Notice: Audio and Video Monitoring / Recording in Progress") or explicit disclaimers before you turn on camera microphones.
 
 * Check your local laws before deploying Ears. You are solely responsible for ensuring that your cameras, microphones, signage, and retention policies comply with all applicable laws in your area.
+
+
+   
 
 # **Open Source and Licensing**
 
